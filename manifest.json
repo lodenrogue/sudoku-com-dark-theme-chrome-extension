@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Sudoku.com Dark Theme",
+  "version": "1.0",
+  "description": "Applies a dark theme to sudoku.com",
+  "content_scripts": [
+    {
+      "matches": ["https://sudoku.com/*"],
+      "css": ["style.css"]
+    }
+  ]
+}
